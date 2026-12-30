@@ -1,21 +1,21 @@
 {
   "author": {
     "name": "nFront Ventures OÜ",
-    "url": "https://folioscale.com"
+    "url": "https://mcp.folioscale.com"
   },
   "description": "Plan outreach, review follow-ups and check the send log with your team’s CRM history and rules.",
   "license": "MIT",
-  "name": "folioscale",
-  "version": "1.6.0",
-  "displayName": "FolioScale",
-  "documentationUrl": "https://folioscale.com/docs/mcp",
-  "homepage": "https://folioscale.com",
+  "name": "nfront",
+  "version": "1.6.1",
+  "displayName": "nFront",
+  "documentationUrl": "https://mcp.folioscale.com/#connect",
+  "homepage": "https://mcp.folioscale.com",
   "keywords": [
     "crm",
     "outreach",
     "sales"
   ],
-  "privacyPolicyUrl": "https://folioscale.com/privacy",
-  "supportUrl": "https://folioscale.com/help",
-  "termsOfServiceUrl": "https://folioscale.com/terms"
+  "privacyPolicyUrl": "https://mcp.folioscale.com/privacy",
+  "supportUrl": "https://mcp.folioscale.com/#support",
+  "termsOfServiceUrl": "https://mcp.folioscale.com/terms"
 }

@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "folioscale": {
+    "nfront": {
       "type": "http",
       "url": "https://mcp.folioscale.com/api/mcp/outreach"
     }
